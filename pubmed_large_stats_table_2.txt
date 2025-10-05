@@ -1,0 +1,128 @@
+Stats for: test_pubmed_qa_large_claude_3_7_api_1.json
+Correct num: 1489 / 1500 = 0.9927
+precision_score (macro): 0.9581
+recall_score (macro): 0.9810
+f1_score (macro): 0.9692
+------------------------------
+
+
+Stats for: test_pubmed_qa_large_claude_3_7_api_2.json
+Correct num: 1491 / 1500 = 0.9940
+precision_score (macro): 0.9559
+recall_score (macro): 0.9968
+f1_score (macro): 0.9753
+------------------------------
+
+
+Stats for: test_pubmed_qa_large_grok_3_api_openai_1.json
+Correct num: 1484 / 1500 = 0.9893
+precision_score (macro): 0.9583
+recall_score (macro): 0.9491
+f1_score (macro): 0.9537
+------------------------------
+
+
+Stats for: test_pubmed_qa_large_grok_3_api_openai_2.json
+Correct num: 1487 / 1500 = 0.9913
+precision_score (macro): 0.9790
+recall_score (macro): 0.9452
+f1_score (macro): 0.9614
+------------------------------
+
+
+Stats for: test_pubmed_qa_large_gpt_4o_1.json
+Correct num: 1477 / 1500 = 0.9847
+precision_score (macro): 0.9055
+recall_score (macro): 0.9818
+f1_score (macro): 0.9398
+------------------------------
+
+
+Stats for: test_pubmed_qa_large_gpt_4o_2.json
+Correct num: 1479 / 1500 = 0.9860
+precision_score (macro): 0.9129
+recall_score (macro): 0.9825
+f1_score (macro): 0.9445
+------------------------------
+
+
+Stats for: test_pubmed_qa_large_deepseek_v3_1.json
+Correct num: 1486 / 1500 = 0.9907
+precision_score (macro): 0.9377
+recall_score (macro): 0.9900
+f1_score (macro): 0.9621
+------------------------------
+
+
+Stats for: test_pubmed_qa_large_deepseek_v3_2.json
+Correct num: 1477 / 1500 = 0.9847
+precision_score (macro): 0.9055
+recall_score (macro): 0.9818
+f1_score (macro): 0.9398
+------------------------------
+
+
+Stats for: test_pubmed_qa_large_nebius_qwen3_235b_1.json
+Correct num: 1492 / 1500 = 0.9947
+precision_score (macro): 0.9771
+recall_score (macro): 0.9771
+f1_score (macro): 0.9771
+------------------------------
+
+
+Stats for: test_pubmed_qa_large_nebius_qwen3_235b_2.json
+Correct num: 1489 / 1500 = 0.9927
+precision_score (macro): 0.9663
+recall_score (macro): 0.9710
+f1_score (macro): 0.9686
+------------------------------
+
+
+Stats for: test_pubmed_qa_large_nebius_qwen25_72b_1.json
+Correct num: 1479 / 1500 = 0.9860
+precision_score (macro): 0.9275
+recall_score (macro): 0.9574
+f1_score (macro): 0.9419
+------------------------------
+
+
+Stats for: test_pubmed_qa_large_nebius_qwen25_72b_2.json
+Correct num: 1484 / 1500 = 0.9893
+precision_score (macro): 0.9392
+recall_score (macro): 0.9742
+f1_score (macro): 0.9559
+------------------------------
+
+
+Stats for: test_pubmed_qa_large_nebius_llama33_70b_1.json
+Correct num: 1481 / 1500 = 0.9873
+precision_score (macro): 0.9265
+recall_score (macro): 0.9732
+f1_score (macro): 0.9484
+------------------------------
+
+
+Stats for: test_pubmed_qa_large_nebius_llama33_70b_2.json
+Correct num: 1479 / 1500 = 0.9860
+precision_score (macro): 0.9213
+recall_score (macro): 0.9674
+f1_score (macro): 0.9430
+------------------------------
+
+
+Stats for: test_pubmed_qa_large_nebius_llama31_405b_1.json
+Correct num: 1474 / 1500 = 0.9827
+precision_score (macro): 0.9411
+recall_score (macro): 0.9054
+f1_score (macro): 0.9224
+------------------------------
+
+
+Stats for: test_pubmed_qa_large_nebius_llama31_405b_2.json
+Correct num: 1483 / 1500 = 0.9887
+precision_score (macro): 0.9620
+recall_score (macro): 0.9387
+f1_score (macro): 0.9500
+------------------------------
+
+

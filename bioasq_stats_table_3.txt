@@ -1,0 +1,112 @@
+Stats for: test_bioasq_gpt_4o_new01.json
+Correct num: 562 / 618 = 0.9094
+precision_score (macro): 0.9012
+recall_score (macro): 0.9028
+f1_score (macro): 0.9020
+------------------------------
+
+
+Stats for: test_bioasq_gpt_4o_new02.json
+Correct num: 567 / 618 = 0.9175
+precision_score (macro): 0.9115
+recall_score (macro): 0.9091
+f1_score (macro): 0.9103
+------------------------------
+
+
+Stats for: test_bioasq_claude_3_7_api_new01.json
+Correct num: 566 / 618 = 0.9159
+precision_score (macro): 0.9071
+recall_score (macro): 0.9117
+f1_score (macro): 0.9093
+------------------------------
+
+
+Stats for: test_bioasq_claude_3_7_api_new02.json
+Correct num: 567 / 618 = 0.9175
+precision_score (macro): 0.9097
+recall_score (macro): 0.9120
+f1_score (macro): 0.9108
+------------------------------
+
+
+Stats for: test_bioasq_deepseek_deepseek_v3_new01.json
+Correct num: 548 / 618 = 0.8867
+precision_score (macro): 0.8918
+recall_score (macro): 0.8606
+f1_score (macro): 0.8726
+------------------------------
+
+
+Stats for: test_bioasq_deepseek_deepseek_v3_new02.json
+Correct num: 549 / 618 = 0.8883
+precision_score (macro): 0.8943
+recall_score (macro): 0.8619
+f1_score (macro): 0.8742
+------------------------------
+
+
+Stats for: test_bioasq_nebius_llama33_70b_new01.json
+Correct num: 564 / 618 = 0.9126
+precision_score (macro): 0.9195
+recall_score (macro): 0.8906
+f1_score (macro): 0.9022
+------------------------------
+
+
+Stats for: test_bioasq_nebius_llama33_70b_new02.json
+Correct num: 563 / 618 = 0.9110
+precision_score (macro): 0.9170
+recall_score (macro): 0.8894
+f1_score (macro): 0.9005
+------------------------------
+
+
+Stats for: test_bioasq_nebius_llama31_405b_new01.json
+Correct num: 545 / 618 = 0.8819
+precision_score (macro): 0.8952
+recall_score (macro): 0.8490
+f1_score (macro): 0.8649
+------------------------------
+
+
+Stats for: test_bioasq_nebius_llama31_405b_new02.json
+Correct num: 552 / 618 = 0.8932
+precision_score (macro): 0.9051
+recall_score (macro): 0.8637
+f1_score (macro): 0.8787
+------------------------------
+
+
+Stats for: test_bioasq_nebius_qwen25_72b_new01.json
+Correct num: 573 / 618 = 0.9272
+precision_score (macro): 0.9254
+recall_score (macro): 0.9157
+f1_score (macro): 0.9202
+------------------------------
+
+
+Stats for: test_bioasq_nebius_qwen25_72b_new02.json
+Correct num: 573 / 618 = 0.9272
+precision_score (macro): 0.9221
+recall_score (macro): 0.9196
+f1_score (macro): 0.9208
+------------------------------
+
+
+Stats for: test_bioasq_nebius_qwen3_235b_new01.json
+Correct num: 534 / 618 = 0.8641
+precision_score (macro): 0.8726
+recall_score (macro): 0.8302
+f1_score (macro): 0.8448
+------------------------------
+
+
+Stats for: test_bioasq_nebius_qwen3_235b_new02.json
+Correct num: 534 / 618 = 0.8641
+precision_score (macro): 0.8805
+recall_score (macro): 0.8253
+f1_score (macro): 0.8427
+------------------------------
+
+
